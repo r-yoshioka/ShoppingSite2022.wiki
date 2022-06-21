@@ -17,7 +17,7 @@
         一度git管理下に置いてしまったファイルは後からgitignoreに追加記述をしても効果がないのでgitの管理下から外す必要がある。
         1. Eclipseでターミナルを起動。[参考](https://www.gwtcenter.com/invoke-cmd-on-eclipse-project)
         2. `$ git rm -r --cached [ファイル名]`管理下から外したいファイルのキャッシュを削除する。[参考](https://qiita.com/kohei_wd/items/f1d224c9257d1e242b58)
-            この時`--cached`を外してしまうとファイルそのものが消えるので注意。
+        この時`--cached`を外してしまうとファイルそのものが消えるので注意。
         3. Eclipse上で「ステージされた変更」に該当ファイルが入るのでコミット、プッシュをする。
         4. githubでプルリクを確認。
             .gitignoreの変更と、該当ファイルの管理排除の差分が出るため確認しマージ。
