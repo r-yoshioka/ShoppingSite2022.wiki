@@ -5,7 +5,7 @@
     1. 下記textファイルを`.gitignore`に名前変更、すべてのテキストとして保存。
         [gitignore.txt](https://github.com/r-yoshioka/ShoppingSite2022/files/8947650/gitignore.txt)
     2. 「Add File」→「Upload Files」で.gitignoreファイルをアップロード。
-    3.　コミット、マージで完了。
+    3. コミット、マージで完了。
 
 - 特定ファイルがgitignoreから漏れてしまった状態で実装に入ってしまった場合
     * 該当ファイルをまだ誰もプッシュしていない場合 
